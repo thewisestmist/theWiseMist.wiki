@@ -1,7 +1,8 @@
-To do: error handling on user inputs
-larger maps
-styling
-hide buttons on desktop
+To do: 
+- error handling on user inputs
+- larger maps
+- styling
+- hide buttons on desktop
 
 Stretch: 
 moving sprite avatar
